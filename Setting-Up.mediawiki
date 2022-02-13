@@ -1,7 +1,19 @@
 class demo:public ConsoleGraphicsEngine {
 public:
 demo(){//constructor
+*_. * . ----
+----
+----
+----
 
+----
+
+----
+
+----
+
+----
+_*
 }
 virtual bool OnUserCreate(){//load any resource here and kb events 
 return true;
